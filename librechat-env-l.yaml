@@ -2497,7 +2497,8 @@ endpoints:
       apiKey: "${OPENROUTER_KEY}"
       baseURL: "https://openrouter.ai/api/v1"
       models:
-        default: ["~deepseek/deepseek-flash-latest"]
+        default:
+          - ~deepseek/deepseek-flash-latest
         fetch: true
       dropParams:
         - "stop"
